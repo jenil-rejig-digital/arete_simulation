@@ -1,0 +1,7 @@
+.env
+*.env
+!.env.example
+*.key
+*.crt
+*.pem
+*.txt
